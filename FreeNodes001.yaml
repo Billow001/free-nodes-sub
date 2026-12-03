@@ -1,10 +1,4 @@
-# 免费节点自测合集 — 2026-12-03 13:46:23 (刷新耗时 417s, 节点 97)
 proxies:
-- name: 🇰🇷KR_1|2.8MB/s
-  port: 1080
-  server: 59.11.209.162
-  skip-cert-verify: true
-  type: socks5
 - cipher: aes-256-gcm
   name: '🇮🇹 意大利 | ITA #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -12,20 +6,6 @@ proxies:
   server: 202.50.253.99
   type: ss
   udp: true
-- name: 巴西 008
-  type: vmess
-  network: ws
-  server: 188.114.99.137
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
 - cipher: aes-256-gcm
   name: '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -96,51 +76,12 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇳🇱NL_19|1.3MB/s
-  network: ws
-  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  port: 443
-  server: 104.21.79.17
-  skip-cert-verify: false
-  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J710F Build/NRD90M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
-    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- name: 🇮🇱 以色列 | ISR
-  server: 00a70eg.il1.h1clayd.click
-  port: 443
-  type: vless
-  uuid: adc1bb9f-9685-49f9-9d21-9607268a2bf9
-  tls: true
-  reality-opts:
-    public-key: 9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI
-    short-id: 93dc5bd3c245edc3
-  servername: 00a70eg.il1.h1clayd.click
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 6b8f273de0a8
-  udp: true
 - name: 🇷🇴RO_1|2.3MB/s
   port: 9002
   server: 193.176.84.39
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇹🇭TH_1|2.0MB/s
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-  port: 42000
-  server: 103.14.164.30
-  skip-cert-verify: true
-  type: socks5
-  username: route164JIa2CBPxfy
 - name: DE_speednode_0004
   port: 443
   server: 213.109.163.119
@@ -184,48 +125,12 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪 德国 | DEU 9
-  server: 88.216.211.210
-  port: 443
-  type: vless
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  tls: true
-  reality-opts:
-    public-key: _wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs
-    short-id: a2c90a606765ae2f
-  servername: main.novaencrypt.com
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: api.v1.StreamService
-  udp: true
 - cipher: aes-256-gcm
   name: 🇮🇹IT_3|3.7MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.90
   type: ss
-  udp: true
-- name: 🇩🇪 德国 | DEU 12
-  server: kir2katoziyan.crackerbinam.org
-  port: 54659
-  type: vless
-  uuid: bd293adb-dff9-4160-bd4b-7b212cd59b1c
-  tls: true
-  reality-opts:
-    public-key: pkgYb2Tdx3hUhG2z2441UEDqnRbE5W3uz0cn91rI5Rw
-    short-id: '79723452'
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /
-    headers:
-      Host:
-      - www.cloudflare.com
   udp: true
 - name: 🇷🇴RO_3|1.1MB/s
   port: 9002
@@ -234,20 +139,6 @@ proxies:
   sni: www.bing.com
   tls: true
   type: http
-- type: vless
-  name: 🇸🇨_塞舌尔
-  server: 196.196.148.247
-  port: 443
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  udp: true
-  tls: true
-  servername: 6bab49t.pl4.h1clayd.click
-  sni: 6bab49t.pl4.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
-    short-id: 3fa7061ba75a8305
 - name: 🇺🇸US_9|3.3MB/s
   port: 9002
   server: 138.199.35.212
@@ -256,19 +147,6 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇳🇱 荷兰 | NLD 7
-  server: gpuger1.inboxlv.app
-  port: 443
-  type: vless
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-  servername: gpuger1.inboxlv.app
-  client-fingerprint: edge
-  network: tcp
-  udp: true
 - name: IE_speednode_0009
   port: 443
   server: 34.249.214.108
@@ -299,22 +177,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪 德国 | DEU 5
-  server: main.novaencrypt.com
-  port: 443
-  type: vless
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  tls: true
-  reality-opts:
-    public-key: _wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs
-    short-id: a2c90a606765ae2f
-  servername: main.novaencrypt.com
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: api.v1.StreamService
-  udp: true
 - name: 🇷🇴RO_8|1.9MB/s
   port: 9002
   server: 193.176.84.20
@@ -329,20 +191,6 @@ proxies:
   sni: www.bing.com
   tls: true
   type: http
-- name: 美国 387
-  type: vmess
-  network: ws
-  server: 172.67.190.164
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
 - type: vless
   name: 🇳🇱_荷兰 (61)
   server: 13.141.36.94
@@ -379,13 +227,6 @@ proxies:
   reality-opts:
     public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
     short-id: 81aa48dc17a132ee
-- name: 🇯🇵JP_1|3.9MB/s
-  password: J5rM2xL9
-  port: 42000
-  server: 103.248.150.238
-  skip-cert-verify: true
-  type: socks5
-  username: tB4vN7qP
 - name: FR_speednode_0008
   port: 19362
   server: 51.159.225.197
@@ -408,19 +249,6 @@ proxies:
   reality-opts:
     public-key: tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU
     short-id: 6fddab1e1e358290
-- name: 🇩🇪 德国 | DEU 11
-  server: 179.254.166.6
-  port: 443
-  type: vless
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-  tls: true
-  servername: voucherportal.cleanfoodshop.org
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  udp: true
 - name: 🇳🇱 荷兰 | NLD 6
   server: 230f3cg.nl22.h1clayd.shop
   port: 443
@@ -437,21 +265,6 @@ proxies:
     grpc-mode: gun
     grpc-service-name: d82a55782c0f
   udp: true
-- type: vless
-  name: 🇮🇪_爱尔兰 (5)
-  server: 83.141.70.167
-  port: 443
-  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: ch.primarymaster.online
-  sni: ch.primarymaster.online
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
-    short-id: 8b8dd8a1c0c468d3
 - name: DK_speednode_0005
   password: None
   port: 9002
@@ -460,22 +273,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇺🇸US_8|3.2MB/s
-  port: 443
-  server: 149.88.21.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸US_6|2.2MB/s
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
 - name: DK_speednode_0004
   port: 9002
   server: 158.173.154.1
@@ -505,14 +302,6 @@ proxies:
   password: None
   port: 9002
   server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DE_speednode_0003
-  password: None
-  port: 443
-  server: 149.36.50.1
   skip-cert-verify: true
   tls: true
   type: http
@@ -550,13 +339,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: GB_speednode_0008
-  port: 443
-  server: 212.102.63.31
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: DK_speednode_0006
   port: 9002
   server: 158.173.154.5
@@ -564,35 +346,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: BE_speednode_0001
-  port: 443
-  server: 146.70.123.98
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: BR_speednode_0002
-  password: None
-  port: 9443
-  server: 152.233.16.174
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸US_10|2.0MB/s
-  password: 75bPoRcB
-  port: 62000
-  server: 216.132.114.27
-  skip-cert-verify: true
-  type: socks5
-  username: JzufiJ62
-- name: 🇲🇽MX_2|1.1MB/s
-  password: KsPAxZGn
-  port: 42000
-  server: 94.194.166.52
-  skip-cert-verify: true
-  type: socks5
-  username: userLRgK
 - type: vless
   name: 🇹🇼_台湾 (8)
   server: free.fugui.lol
@@ -608,22 +361,6 @@ proxies:
   reality-opts:
     public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
     short-id: fa514b83
-- name: 🇭🇰 香港1|@ripaojiedian
-  server: 191.223.39.67
-  port: 443
-  type: vless
-  uuid: 3c986496-0031-48fb-a2dd-8242be04f2c0
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
 - name: 🇺🇸 美国 | USA 17
   server: 83.141.73.90
   port: 443
@@ -638,43 +375,6 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   udp: true
-- name: 🇯🇵 日本1|@ripaojiedian
-  server: 172.81.96.14
-  port: 443
-  type: vless
-  uuid: 46e9a934-6a89-48c2-9832-38cfc70ea8d9
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: 6fe1b8edbe2e29e7
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- type: vless
-  name: 🇩🇪_德国 (9)
-  server: 21fe89t.de35.h1clayd.shop
-  port: 443
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
-  udp: true
-  tls: true
-  servername: 21fe89t.de35.h1clayd.shop
-  sni: 21fe89t.de35.h1clayd.shop
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
-    short-id: e8ad90b7cad2ed75
-- name: 🇲🇽MX_3|3.0MB/s
-  password: VvUAFi2E
-  port: 62000
-  server: 72.57.228.87
-  skip-cert-verify: true
-  type: socks5
-  username: UBXich0K
 - name: 巴西 004
   type: vless
   network: xhttp
@@ -715,36 +415,6 @@ proxies:
   skip-cert-verify: true
   type: socks5
   username: QyVdo5ks
-- name: 🇲🇽MX_1|3.0MB/s
-  password: lcFa8dTH
-  port: 62000
-  server: 94.194.165.96
-  skip-cert-verify: true
-  type: socks5
-  username: QyVdo5ks
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-  mtu: 1280
-  name: 🇨🇳CN_1|1.9MB/s
-  password: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  port: 8742
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.207
-  skip-cert-verify: false
-  tls: false
-  type: wireguard
-- name: NL_speednode_0014
-  port: 443
-  server: 149.36.51.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: ProxyPool | 🇺🇸 美国 | USA 20
   server: 196.196.149.34
   port: 443
@@ -762,39 +432,6 @@ proxies:
     host: 35295cx.us8.h1clayd.click
     mode: auto
   udp: true
-- name: 🇷🇸RS_1|3.0MB/s
-  port: 443
-  server: 146.70.221.18
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇳🇱 荷兰 | NLD 3
-  server: 89.124.95.171
-  port: 443
-  type: vless
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-  servername: data4.inboxlv.app
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- type: vless
-  name: 🇳🇱_荷兰 (17)
-  server: data5.inboxlv.app
-  port: 443
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: data5.inboxlv.app
-  sni: data5.inboxlv.app
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
 - type: vless
   name: 🇹🇼_台湾 (3)
   server: free.fugui.lol
@@ -824,90 +461,6 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
-- name: 🇲🇽MX_4|1.1MB/s
-  password: 2j7CCZQb
-  port: 62000
-  server: 94.194.164.203
-  skip-cert-verify: true
-  type: socks5
-  username: rVkkraqT
-- type: vless
-  name: 🇹🇼_台湾 (13)
-  server: free.fugui.lol
-  port: 47396
-  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: swdist.apple.com
-  sni: swdist.apple.com
-  skip-cert-verify: false
-  client-fingerprint: ios
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-- name: 🇮🇹IT_8|2.6MB/s
-  password: JdFlrZhqHP
-  port: 1080
-  server: 69.16.157.244
-  skip-cert-verify: true
-  type: socks5
-  username: ufCobhydz4Wd
-- type: vless
-  name: 🇳🇱_荷兰 (19)
-  server: data4.inboxlv.app
-  port: 443
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: data4.inboxlv.app
-  sni: data4.inboxlv.app
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
-- name: 🇮🇷 伊朗 | IRN
-  server: kir2kos.captain-na.com
-  port: 31701
-  type: vless
-  uuid: c719556f-f509-41c2-927f-bb92dbdffac6
-  tls: true
-  reality-opts:
-    public-key: dRxUwM7VjEKrj2zWNAiH4-lwwaQUkLJwH_jxwnFJQGc
-    short-id: 9909df59bd6a3835
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /
-    headers:
-      Host:
-      - www.cloudflare.com
-  udp: true
-- type: vless
-  name: 🇳🇱_荷兰 (4)
-  server: 6ff5f9t.fi7.h1clayd.click
-  port: 443
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
-  udp: true
-  tls: true
-  servername: 6ff5f9t.fi7.h1clayd.click
-  sni: 6ff5f9t.fi7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ
-    short-id: 057e3af4c6596d4b
-- name: 🇮🇩ID_1|1.5MB/s
-  password: APJ7RmY9
-  port: 62000
-  server: 202.155.99.212
-  skip-cert-verify: true
-  type: socks5
-  username: gebHTLF6
 - name: 🇺🇸 美国 | USA 4
   server: d.666866666.xyz
   port: 443
@@ -922,42 +475,6 @@ proxies:
     host: d.666866666.xyz
     mode: auto
   udp: true
-- name: 🇳🇱 荷兰 | NLD 12
-  server: 2fce41g.nl24.h1clayd.shop
-  port: 443
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  tls: true
-  reality-opts:
-    public-key: XHCqfsuGGyAuPdWsU77IqNH3lOwPH7yRKsOTuQKBR2k
-    short-id: bc949760bafefd5d
-  servername: 2fce41g.nl24.h1clayd.shop
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 609ddd87eaca
-  udp: true
-- name: 美国 384
-  type: vmess
-  network: ws
-  server: www.shopify.com
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-- name: 🇺🇸US_2|2.0MB/s
-  password: l1tlrdx52v
-  port: 62000
-  server: 66.253.2.69
-  type: socks5
-  username: u_rb1dba2
 - type: hysteria
   name: 🇺🇸_US_美国_IPV4 (3)
   server: 137.175.82.42
@@ -972,36 +489,6 @@ proxies:
   up: '20'
   down: '20'
   auth-str: dongtaiwang.com
-- name: 美国 386
-  type: vmess
-  network: ws
-  server: 172.64.145.93
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-- name: 🇹🇼 台湾4|@ripaojiedian
-  server: 104.192.82.14
-  port: 443
-  type: vless
-  uuid: 6c42fef6-9438-4d14-84f0-8937e30cd00c
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-    short-id: 664f6c2dcbea3b3d
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -1013,9 +500,7 @@ proxy-groups:
   - ♻️ 自动选择
   - 🔁 故障转移
   - 🎯 全球直连
-  - 🇰🇷KR_1|2.8MB/s
   - '🇮🇹 意大利 | ITA #1'
-  - 巴西 008
   - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
   - 🇮🇹IT_4|2.8MB/s
   - 🇮🇹IT_8|3.2MB/s
@@ -1026,90 +511,48 @@ proxy-groups:
   - 🇮🇹IT_5|3.1MB/s
   - 🇮🇹IT_9|2.5MB/s
   - 🇩🇪DE_4|3.2MB/s
-  - 🇳🇱NL_19|1.3MB/s
-  - 🇮🇱 以色列 | ISR
   - 🇷🇴RO_1|2.3MB/s
-  - 🇹🇭TH_1|2.0MB/s
   - DE_speednode_0004
   - 🇺🇸US_26|3.0MB/s
   - 🇺🇸US_7|3.1MB/s
   - 🇳🇱 荷兰 | NLD 4
   - FR_speednode_0007
-  - 🇩🇪 德国 | DEU 9
   - 🇮🇹IT_3|3.7MB/s
-  - 🇩🇪 德国 | DEU 12
   - 🇷🇴RO_3|1.1MB/s
-  - 🇸🇨_塞舌尔
   - 🇺🇸US_9|3.3MB/s
-  - 🇳🇱 荷兰 | NLD 7
   - IE_speednode_0009
   - IE_speednode_0010
   - RO_speednode_0024
   - 🇷🇴RO_7|3.3MB/s
-  - 🇩🇪 德国 | DEU 5
   - 🇷🇴RO_8|1.9MB/s
   - 🇷🇴RO_6|1.9MB/s
-  - 美国 387
   - 🇳🇱_荷兰 (61)
   - 🇷🇴RO_2|1.7MB/s
   - 🇸🇨_塞舌尔 (3)
-  - 🇯🇵JP_1|3.9MB/s
   - FR_speednode_0008
   - 🇨🇾_塞浦路斯
-  - 🇩🇪 德国 | DEU 11
   - 🇳🇱 荷兰 | NLD 6
-  - 🇮🇪_爱尔兰 (5)
   - DK_speednode_0005
-  - 🇺🇸US_8|3.2MB/s
-  - 🇺🇸US_6|2.2MB/s
   - DK_speednode_0004
   - NL_speednode_0016
   - NL_speednode_0015
   - NL_speednode_0020
-  - DE_speednode_0003
   - 🇳🇱NL_15|3.0MB/s
   - NL_speednode_0018
   - 🇳🇱NL_9|2.9MB/s
   - NL_speednode_0022
-  - GB_speednode_0008
   - DK_speednode_0006
-  - BE_speednode_0001
-  - BR_speednode_0002
-  - 🇺🇸US_10|2.0MB/s
-  - 🇲🇽MX_2|1.1MB/s
   - 🇹🇼_台湾 (8)
-  - 🇭🇰 香港1|@ripaojiedian
   - 🇺🇸 美国 | USA 17
-  - 🇯🇵 日本1|@ripaojiedian
-  - 🇩🇪_德国 (9)
-  - 🇲🇽MX_3|3.0MB/s
   - 巴西 004
   - 🇮🇱IL_1|3.4MB/s
   - 🇦🇪_阿拉伯联合酋长国
   - 🇲🇽MX_5|2.1MB/s
-  - 🇲🇽MX_1|3.0MB/s
-  - 🇨🇳CN_1|1.9MB/s
-  - NL_speednode_0014
   - ProxyPool | 🇺🇸 美国 | USA 20
-  - 🇷🇸RS_1|3.0MB/s
-  - 🇳🇱 荷兰 | NLD 3
-  - 🇳🇱_荷兰 (17)
   - 🇹🇼_台湾 (3)
   - 🇸🇨_塞舌尔 (12)
-  - 🇲🇽MX_4|1.1MB/s
-  - 🇹🇼_台湾 (13)
-  - 🇮🇹IT_8|2.6MB/s
-  - 🇳🇱_荷兰 (19)
-  - 🇮🇷 伊朗 | IRN
-  - 🇳🇱_荷兰 (4)
-  - 🇮🇩ID_1|1.5MB/s
   - 🇺🇸 美国 | USA 4
-  - 🇳🇱 荷兰 | NLD 12
-  - 美国 384
-  - 🇺🇸US_2|2.0MB/s
   - 🇺🇸_US_美国_IPV4 (3)
-  - 美国 386
-  - 🇹🇼 台湾4|@ripaojiedian
 - name: ⚡ 日常快线
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -1121,25 +564,19 @@ proxy-groups:
   - DE_speednode_0004
   - 🇮🇹IT_3|3.7MB/s
   - FR_speednode_0008
-  - 🇰🇷KR_1|2.8MB/s
-  - 巴西 008
   - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
   - 🇮🇹IT_4|2.8MB/s
   - 🇮🇹IT_8|3.2MB/s
+  - 🇮🇹IT_6|3.7MB/s
+  - '🇮🇹 意大利 | ITA #2'
 - name: 🌏 亚洲精选
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 60
   proxies:
-  - 🇰🇷KR_1|2.8MB/s
-  - 🇯🇵JP_1|3.9MB/s
   - 🇹🇼_台湾 (8)
-  - 🇭🇰 香港1|@ripaojiedian
-  - 🇯🇵 日本1|@ripaojiedian
   - 🇹🇼_台湾 (3)
-  - 🇹🇼_台湾 (13)
-  - 🇹🇼 台湾4|@ripaojiedian
 - name: 🔒 加密专线
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -1147,7 +584,6 @@ proxy-groups:
   tolerance: 60
   proxies:
   - '🇮🇹 意大利 | ITA #1'
-  - 巴西 008
   - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
   - 🇮🇹IT_4|2.8MB/s
   - 🇮🇹IT_8|3.2MB/s
@@ -1156,40 +592,39 @@ proxy-groups:
   - 🇮🇹IT_7|3.4MB/s
   - 🇮🇹IT_5|3.1MB/s
   - 🇮🇹IT_9|2.5MB/s
-  - 🇳🇱NL_19|1.3MB/s
-  - 🇮🇱 以色列 | ISR
   - 🇳🇱 荷兰 | NLD 4
-  - 🇩🇪 德国 | DEU 9
   - 🇮🇹IT_3|3.7MB/s
-  - 🇩🇪 德国 | DEU 12
-  - 🇸🇨_塞舌尔
-  - 🇳🇱 荷兰 | NLD 7
-  - 🇩🇪 德国 | DEU 5
-  - 美国 387
+  - 🇳🇱_荷兰 (61)
+  - 🇸🇨_塞舌尔 (3)
+  - 🇨🇾_塞浦路斯
+  - 🇳🇱 荷兰 | NLD 6
+  - 🇹🇼_台湾 (8)
+  - 🇺🇸 美国 | USA 17
+  - 巴西 004
+  - 🇦🇪_阿拉伯联合酋长国
+  - ProxyPool | 🇺🇸 美国 | USA 20
 - name: 🎬 油管优选
   type: fallback
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
-  - 🇮🇹IT_5|3.1MB/s
-  - 🇮🇹IT_4|2.8MB/s
+  - US_speednode_0027
+  - 🇺🇸US_26|3.0MB/s
+  - 🇺🇸US_7|3.1MB/s
+  - 🇺🇸US_9|3.3MB/s
+  - 🇺🇸 美国 | USA 17
+  - ProxyPool | 🇺🇸 美国 | USA 20
   - '🇮🇹 意大利 | ITA #1'
+  - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
+  - 🇮🇹IT_4|2.8MB/s
   - 🇮🇹IT_8|3.2MB/s
-  - 🇮🇹IT_3|3.7MB/s
-  - 🇮🇹IT_9|2.5MB/s
-  - 🇮🇹IT_6|3.7MB/s
-  - '🇮🇹 意大利 | ITA #2'
-  - 🇩🇪 德国 | DEU 9
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
   proxies: &id001
-  - 🇰🇷KR_1|2.8MB/s
   - '🇮🇹 意大利 | ITA #1'
-  - 巴西 008
   - '🇮🇹[www.v2nodes.com] ss-IT-1619... #2'
   - 🇮🇹IT_4|2.8MB/s
   - 🇮🇹IT_8|3.2MB/s
@@ -1200,90 +635,48 @@ proxy-groups:
   - 🇮🇹IT_5|3.1MB/s
   - 🇮🇹IT_9|2.5MB/s
   - 🇩🇪DE_4|3.2MB/s
-  - 🇳🇱NL_19|1.3MB/s
-  - 🇮🇱 以色列 | ISR
   - 🇷🇴RO_1|2.3MB/s
-  - 🇹🇭TH_1|2.0MB/s
   - DE_speednode_0004
   - 🇺🇸US_26|3.0MB/s
   - 🇺🇸US_7|3.1MB/s
   - 🇳🇱 荷兰 | NLD 4
   - FR_speednode_0007
-  - 🇩🇪 德国 | DEU 9
   - 🇮🇹IT_3|3.7MB/s
-  - 🇩🇪 德国 | DEU 12
   - 🇷🇴RO_3|1.1MB/s
-  - 🇸🇨_塞舌尔
   - 🇺🇸US_9|3.3MB/s
-  - 🇳🇱 荷兰 | NLD 7
   - IE_speednode_0009
   - IE_speednode_0010
   - RO_speednode_0024
   - 🇷🇴RO_7|3.3MB/s
-  - 🇩🇪 德国 | DEU 5
   - 🇷🇴RO_8|1.9MB/s
   - 🇷🇴RO_6|1.9MB/s
-  - 美国 387
   - 🇳🇱_荷兰 (61)
   - 🇷🇴RO_2|1.7MB/s
   - 🇸🇨_塞舌尔 (3)
-  - 🇯🇵JP_1|3.9MB/s
   - FR_speednode_0008
   - 🇨🇾_塞浦路斯
-  - 🇩🇪 德国 | DEU 11
   - 🇳🇱 荷兰 | NLD 6
-  - 🇮🇪_爱尔兰 (5)
   - DK_speednode_0005
-  - 🇺🇸US_8|3.2MB/s
-  - 🇺🇸US_6|2.2MB/s
   - DK_speednode_0004
   - NL_speednode_0016
   - NL_speednode_0015
   - NL_speednode_0020
-  - DE_speednode_0003
   - 🇳🇱NL_15|3.0MB/s
   - NL_speednode_0018
   - 🇳🇱NL_9|2.9MB/s
   - NL_speednode_0022
-  - GB_speednode_0008
   - DK_speednode_0006
-  - BE_speednode_0001
-  - BR_speednode_0002
-  - 🇺🇸US_10|2.0MB/s
-  - 🇲🇽MX_2|1.1MB/s
   - 🇹🇼_台湾 (8)
-  - 🇭🇰 香港1|@ripaojiedian
   - 🇺🇸 美国 | USA 17
-  - 🇯🇵 日本1|@ripaojiedian
-  - 🇩🇪_德国 (9)
-  - 🇲🇽MX_3|3.0MB/s
   - 巴西 004
   - 🇮🇱IL_1|3.4MB/s
   - 🇦🇪_阿拉伯联合酋长国
   - 🇲🇽MX_5|2.1MB/s
-  - 🇲🇽MX_1|3.0MB/s
-  - 🇨🇳CN_1|1.9MB/s
-  - NL_speednode_0014
   - ProxyPool | 🇺🇸 美国 | USA 20
-  - 🇷🇸RS_1|3.0MB/s
-  - 🇳🇱 荷兰 | NLD 3
-  - 🇳🇱_荷兰 (17)
   - 🇹🇼_台湾 (3)
   - 🇸🇨_塞舌尔 (12)
-  - 🇲🇽MX_4|1.1MB/s
-  - 🇹🇼_台湾 (13)
-  - 🇮🇹IT_8|2.6MB/s
-  - 🇳🇱_荷兰 (19)
-  - 🇮🇷 伊朗 | IRN
-  - 🇳🇱_荷兰 (4)
-  - 🇮🇩ID_1|1.5MB/s
   - 🇺🇸 美国 | USA 4
-  - 🇳🇱 荷兰 | NLD 12
-  - 美国 384
-  - 🇺🇸US_2|2.0MB/s
   - 🇺🇸_US_美国_IPV4 (3)
-  - 美国 386
-  - 🇹🇼 台湾4|@ripaojiedian
 - name: 🔁 故障转移
   type: fallback
   url: https://www.gstatic.com/generate_204
